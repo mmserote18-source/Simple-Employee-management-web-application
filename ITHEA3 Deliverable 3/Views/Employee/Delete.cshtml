@@ -1,0 +1,18 @@
+@model ITHEA3_Deliverable_3.Models.Employee
+
+<h2>Delete Employee</h2>
+
+<h3>Are you sure you want to delete this?</h3>
+
+<div>
+    <h4>@Model.FullName</h4>
+    <p>Email: @Model.EmailAddress</p>
+    <p>Job Title: @Model.JobTitle</p>
+    <p>Department: @Model.Department</p>
+</div>
+
+<form asp-action="Delete" method="post">
+    <input type="hidden" name="employeeID" value="@Model.EmployeeID" />
+    <button type="submit">Delete</button> |
+    <a asp-action="Index">Cancel</a>
+</form>

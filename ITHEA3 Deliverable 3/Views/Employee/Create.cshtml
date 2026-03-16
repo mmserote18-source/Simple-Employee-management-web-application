@@ -1,0 +1,28 @@
+﻿@model ITHEA3_Deliverable_3.Models.Employee
+
+<h2>Create New Employee</h2>
+
+<form asp-action="Create" method="post">
+    <div>
+        <label>Full Name:</label>
+        <input asp-for="FullName" />
+        <span asp-validation-for="FullName" style="color:red"></span>
+    </div>
+    <div>
+        <label>Email Address:</label>
+        <input asp-for="EmailAddress" />
+        <span asp-validation-for="EmailAddress" style="color:red"></span>
+    </div>
+    <div>
+        <label>Job Title:</label>
+        <input asp-for="JobTitle" />
+        <span asp-validation-for="JobTitle" style="color:red"></span>
+    </div>
+    <div>
+        <label>Department:</label>
+        <input asp-for="Department" />
+        <span asp-validation-for="Department" style="color:red"></span>
+    </div>
+    <button type="submit">Create</button> |
+    <a asp-action="Index">Cancel</a>
+</form>

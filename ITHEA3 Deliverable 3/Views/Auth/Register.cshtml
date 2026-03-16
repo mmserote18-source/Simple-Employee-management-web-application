@@ -1,0 +1,23 @@
+@model ITHEA3_Deliverable_3.Models.AdminUser
+
+<h2>Admin Registration</h2>
+
+<form asp-action="Register" method="post">
+    <div>
+        <label>Username:</label>
+        <input asp-for="Username" />
+        <span asp-validation-for="Username" style="color:red"></span>
+    </div>
+    <div>
+        <label>Password:</label>
+        <input type="password" asp-for="Password" />
+        <span asp-validation-for="Password" style="color:red"></span>
+    </div>
+    <button type="submit">Register</button> |
+    <a asp-action="Login">Back to Login</a>
+
+    @if (ViewData.ModelState.ErrorCount > 0)
+    {
+        <p style="color:red">@ViewData.ModelState.Values.First().Errors.First().ErrorMessage</p>
+    }
+</form>

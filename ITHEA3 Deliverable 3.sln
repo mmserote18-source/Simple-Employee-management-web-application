@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ITHEA3 Deliverable 3", "ITHEA3 Deliverable 3\ITHEA3 Deliverable 3.csproj", "{F16411CF-A508-4659-89CA-4ADA067DA53C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F16411CF-A508-4659-89CA-4ADA067DA53C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F16411CF-A508-4659-89CA-4ADA067DA53C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F16411CF-A508-4659-89CA-4ADA067DA53C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F16411CF-A508-4659-89CA-4ADA067DA53C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F83AC508-53E5-4208-B56C-87DCC7330E58}
+	EndGlobalSection
+EndGlobal

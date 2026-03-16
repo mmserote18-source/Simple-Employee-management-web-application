@@ -1,0 +1,34 @@
+﻿@model IEnumerable<ITHEA3_Deliverable_3.Models.Employee>
+
+<h2>Employee List</h2>
+
+<a asp-action="Create">Add New Employee</a> | <a asp-controller="Auth" asp-action="Logout">Logout</a>
+
+<table border="1" cellpadding="5" cellspacing="0">
+    <thead>
+        <tr>
+            <th>Employee ID</th>
+            <th>Full Name</th>
+            <th>Email Address</th>
+            <th>Job Title</th>
+            <th>Department</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var employee in Model)
+        {
+            <tr>
+                <td>@employee.EmployeeID</td>
+                <td>@employee.FullName</td>
+                <td>@employee.EmailAddress</td>
+                <td>@employee.JobTitle</td>
+                <td>@employee.Department</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@employee.EmployeeID">Edit</a> |
+                    <a asp-action="Delete" asp-route-id="@employee.EmployeeID">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
